@@ -1,0 +1,1030 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- Ambient Decorative Orbs -->
+<div class="blur-orb-1"></div>
+<div class="blur-orb-2"></div>
+
+<!-- ==========================================
+     HERO SECTION
+     ========================================== -->
+<section id="hero" class="d-flex align-items-center">
+    <!-- Cinematic Floating Particles Background -->
+    <div class="hero-particles">
+        <div class="particle p-1"></div>
+        <div class="particle p-2"></div>
+        <div class="particle p-3"></div>
+        <div class="particle p-4"></div>
+        <div class="particle p-5"></div>
+    </div>
+    
+    <div class="container">
+        <div class="row align-items-center justify-content-between">
+            <!-- Left Narrative Column -->
+            <div class="col-lg-6 text-start reveal-on-scroll">
+                <span class="hero-subtitle mb-2 d-inline-block">Welcome to my space</span>
+                <h1 class="hero-title">
+                    Hi, I'm <br>
+                    <span style="background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">VADTHYA SHIVA PRASAD NAIK</span>
+                </h1>
+                
+                <!-- Typing Carousel -->
+                <div class="typed-text-container">
+                    <span class="typed-text"></span><span class="typed-cursor">|</span>
+                </div>
+                
+                <p class="hero-description text-muted">
+                    A highly dedicated Computer Science engineer specializing in building high-performance full-stack applications with Python, Java, and Flask. Recognized as a global competitive programming talent (TCS CodeVita Rank 361) with a deep focus on scalable backend logic, machine learning systems, and robust database design.
+                </p>
+                
+                <!-- Hero Actions -->
+                <div class="hero-actions mt-4">
+                    <a href="#projects" class="btn btn-gradient">
+                        <i class="fas fa-tasks me-2"></i>View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-outline-custom">
+                        <i class="fas fa-paper-plane me-2"></i>Let's Connect
+                    </a>
+                </div>
+                
+                <!-- Social Links -->
+                <div class="hero-socials mt-4 d-flex align-items-center flex-wrap gap-2">
+                    <span class="text-muted me-2">Profiles:</span>
+                    <a href="https://www.linkedin.com/in/vadthya-shiva-prasad-naik-5352a134a" target="_blank" class="social-icon" aria-label="LinkedIn" style="text-decoration: none; color: var(--text-secondary); margin-right: 12px; font-size: 1.25rem;"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/vadthyashivaprasadnaik" target="_blank" class="social-icon" aria-label="GitHub" style="text-decoration: none; color: var(--text-secondary); margin-right: 12px; font-size: 1.25rem;"><i class="fab fa-github"></i></a>
+                    <span class="text-muted mx-2">|</span>
+                    <a href="mailto:vshivaprasadnaik@gmail.com" class="social-icon-text" style="text-decoration: none; color: var(--text-secondary); font-size: 0.95rem; font-weight: 500; transition: color 0.3s ease;" onmouseover="this.style.color='var(--primary-color)'" onmouseout="this.style.color='var(--text-secondary)'">
+                        <i class="fas fa-envelope me-2" style="color: var(--primary-color);"></i>vshivaprasadnaik@gmail.com
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Right Profile Image Column (Clean & Professional CEO Style) -->
+            <div class="col-lg-5 mt-5 mt-lg-0 d-flex justify-content-center align-items-center reveal-on-scroll stagger-2">
+                <div class="profile-img-container">
+                    <img src="{{ url_for('static', filename='images/profile.jpg') }}" class="img-fluid profile-static-img" alt="VADTHYA SHIVA PRASAD NAIK" fetchpriority="high">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     STATISTICS / METRICS BANNER
+     ========================================== -->
+<section class="py-4 reveal-on-scroll">
+    <div class="container">
+        <div class="glass-panel py-2 px-4 shadow-sm border border-secondary border-opacity-10">
+            <div class="row text-center align-items-center">
+                <div class="col-md-3 col-sm-6 py-3 border-end border-secondary border-opacity-10">
+                    <span class="stat-number">Rank 361</span>
+                    <span class="stat-label">TCS CodeVita Global</span>
+                </div>
+                <div class="col-md-3 col-sm-6 py-3 border-end border-secondary border-opacity-10">
+                    <span class="stat-number">250+</span>
+                    <span class="stat-label">CodeChef Solved</span>
+                </div>
+                <div class="col-md-3 col-sm-6 py-3 border-end border-secondary border-opacity-10">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Professional Internships</span>
+                </div>
+                <div class="col-md-3 col-sm-6 py-3">
+                    <span class="stat-number">7.66</span>
+                    <span class="stat-label">B.Tech CGPA</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     ABOUT ME SECTION
+     ========================================== -->
+<section id="about" class="section-padding reveal-on-scroll">
+    <div class="container">
+        <div class="section-title-container text-center reveal-on-scroll">
+            <span class="section-subtitle">Get to know me</span>
+            <h2 class="section-title">About Me</h2>
+        </div>
+        
+        <div class="row align-items-center justify-content-between g-5">
+            <!-- Left Narrative Column -->
+            <div class="col-lg-7">
+                <h3 class="fw-bold mb-3" style="font-family: var(--font-heading);">Engineering High-Performance Solutions</h3>
+                <p class="text-secondary leading-relaxed mb-4">
+                    I am an active Computer Science student at **Narsimha Reddy Engineering College (NRCM)**, dedicated to translating complex algorithmic concepts into highly reliable, commercial-grade software products.
+                </p>
+                
+                <!-- Highlight bullets for recruiter scannability -->
+                <div class="about-highlights mb-4 text-secondary">
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <div class="text-primary fs-5 mt-1"><i class="bi bi-patch-check-fill animate-pulse"></i></div>
+                        <div>
+                            <strong class="text-white">Elite Algorithmic Competency:</strong> Ranked <span class="text-info fw-semibold">Global 361 in TCS CodeVita Season 13</span> (campus #1 performer) and maintained a <span class="text-warning fw-semibold">50-day Gold Streak</span> on CodeChef.
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <div class="text-primary fs-5 mt-1"><i class="bi bi-patch-check-fill animate-pulse"></i></div>
+                        <div>
+                            <strong class="text-white">Enterprise Full-Stack Internships:</strong> Completed 3 professional developer internships, gaining hands-on experience building production APIs and enterprise portal backend systems.
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <div class="text-primary fs-5 mt-1"><i class="bi bi-patch-check-fill animate-pulse"></i></div>
+                        <div>
+                            <strong class="text-white">Intelligent ML Architectures:</strong> Actively creating Natural Language Processing (NLP) solutions and integrations with modern dialog engines.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Strengths / Competencies block -->
+                <div class="row mt-4 g-3">
+                    <div class="col-6">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="text-primary fs-4 animated-icon-pulse"><i class="bi bi-cpu-fill"></i></span>
+                            <span class="fw-semibold">Problem Solving</span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="text-primary fs-4 animated-icon-pulse"><i class="bi bi-diagram-3-fill"></i></span>
+                            <span class="fw-semibold">DSA & OOP</span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="text-primary fs-4 animated-icon-pulse"><i class="bi bi-bezier2"></i></span>
+                            <span class="fw-semibold">AI/ML Basics</span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="text-primary fs-4 animated-icon-pulse"><i class="bi bi-people-fill"></i></span>
+                            <span class="fw-semibold">Leadership & Teamwork</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Interests grid -->
+            <div class="col-lg-5">
+                <div class="row g-4">
+                    <div class="col-sm-6">
+                        <div class="glass-panel glass-panel-hover about-interest-card">
+                            <i class="bi bi-code-slash animated-icon"></i>
+                            <h5 class="fw-bold mb-2">Full Stack</h5>
+                            <p class="text-muted small mb-0">Building modular backends with Flask & Java coupled with responsive frontends.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="glass-panel glass-panel-hover about-interest-card">
+                            <i class="bi bi-graph-up-arrow animated-icon-spin"></i>
+                            <h5 class="fw-bold mb-2">Algorithms</h5>
+                            <p class="text-muted small mb-0">Solving complex data structure problems and scaling time-complex runtimes.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="glass-panel glass-panel-hover about-interest-card">
+                            <i class="bi bi-chat-left-dots animated-icon"></i>
+                            <h5 class="fw-bold mb-2">GenAI & NLP</h5>
+                            <p class="text-muted small mb-0">Integrating Dialogflow and NLP capabilities for smart chatbot solutions.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="glass-panel glass-panel-hover about-interest-card">
+                            <i class="bi bi-layers-half animated-icon-pulse"></i>
+                            <h5 class="fw-bold mb-2">CS Fundamentals</h5>
+                            <p class="text-muted small mb-0">Strong command over Object Oriented Principles, Database Systems, & Git workflows.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     TECHNICAL SKILLS SECTION
+     ========================================== -->
+<section id="skills" class="section-padding bg-black bg-opacity-10 reveal-on-scroll">
+    <div class="container">
+        <div class="section-title-container text-center reveal-on-scroll">
+            <span class="section-subtitle">My Toolbox</span>
+            <h2 class="section-title">Technical Skills</h2>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Languages -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-1">
+                <div class="glass-panel skill-category-card">
+                    <h4 class="skill-category-title">
+                        <i class="bi bi-terminal-fill text-primary"></i> Programming Languages
+                    </h4>
+                    <div class="skill-badge-deck">
+                        <span class="skill-badge"><i class="fab fa-java text-danger"></i> Java</span>
+                        <span class="skill-badge"><i class="fab fa-python text-warning"></i> Python</span>
+                        <span class="skill-badge"><i class="fab fa-js text-warning"></i> JavaScript</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Web Technologies -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-2">
+                <div class="glass-panel skill-category-card">
+                    <h4 class="skill-category-title">
+                        <i class="bi bi-globe2 text-secondary"></i> Web & Frameworks
+                    </h4>
+                    <div class="skill-badge-deck">
+                        <span class="skill-badge"><i class="fab fa-html5 text-danger"></i> HTML5</span>
+                        <span class="skill-badge"><i class="fab fa-css3-alt text-primary"></i> CSS3</span>
+                        <span class="skill-badge"><i class="fab fa-bootstrap text-purple"></i> Bootstrap</span>
+                        <span class="skill-badge"><i class="bi bi-filetype-py text-info"></i> Flask</span>
+                        <span class="skill-badge"><i class="fab fa-react text-info"></i> React</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CS Core Concepts -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-3">
+                <div class="glass-panel skill-category-card">
+                    <h4 class="skill-category-title">
+                        <i class="bi bi-book-half text-success"></i> Concepts & DSA
+                    </h4>
+                    <div class="skill-badge-deck">
+                        <span class="skill-badge"><i class="bi bi-box-seam"></i> Object-Oriented Programming (OOP)</span>
+                        <span class="skill-badge"><i class="bi bi-calculator"></i> Problem Solving</span>
+                        <span class="skill-badge"><i class="bi bi-diagram-3"></i> Data Structures & Algorithms (DSA)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tools & Platforms -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-4">
+                <div class="glass-panel skill-category-card">
+                    <h4 class="skill-category-title">
+                        <i class="bi bi-gear-fill text-warning"></i> Tools & Platforms
+                    </h4>
+                    <div class="skill-badge-deck">
+                        <span class="skill-badge"><i class="fab fa-git-alt text-danger"></i> Git</span>
+                        <span class="skill-badge"><i class="fab fa-github"></i> GitHub</span>
+                        <span class="skill-badge"><i class="bi bi-code-square text-primary"></i> VS Code</span>
+                        <span class="skill-badge"><i class="bi bi-box-arrow-in-right text-success"></i> Spring Tools Suite</span>
+                        <span class="skill-badge"><i class="bi bi-send text-orange"></i> Postman</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Domains -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-5">
+                <div class="glass-panel skill-category-card">
+                    <h4 class="skill-category-title">
+                        <i class="bi bi-bezier text-info"></i> Specialized Domains
+                    </h4>
+                    <div class="skill-badge-deck">
+                        <span class="skill-badge"><i class="bi bi-robot"></i> Machine Learning Fundamentals</span>
+                        <span class="skill-badge"><i class="bi bi-chat-text"></i> Natural Language Processing (NLP)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Soft Skills -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-6">
+                <div class="glass-panel skill-category-card">
+                    <h4 class="skill-category-title">
+                        <i class="bi bi-people-fill text-danger"></i> Leadership & Soft Skills
+                    </h4>
+                    <div class="skill-badge-deck">
+                        <span class="skill-badge"><i class="bi bi-hourglass-split"></i> Time Management</span>
+                        <span class="skill-badge"><i class="bi bi-chat-left-text"></i> Communication</span>
+                        <span class="skill-badge"><i class="bi bi-link-45deg"></i> Network Building</span>
+                        <span class="skill-badge"><i class="bi bi-award"></i> Leadership Skills</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     EXPERIENCE / INTERNSHIPS TIMELINE
+     ========================================== -->
+<section id="experience" class="section-padding reveal-on-scroll">
+    <div class="container">
+        <div class="section-title-container text-center reveal-on-scroll">
+            <span class="section-subtitle">My Career Path</span>
+            <h2 class="section-title">Internship Experience</h2>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="timeline">
+                    <!-- Internship 1 -->
+                    <div class="timeline-item reveal-on-scroll stagger-1">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-panel timeline-content glass-panel-hover">
+                            <div class="timeline-meta">
+                                <div>
+                                    <h4 class="timeline-title">Python Full Stack Intern</h4>
+                                    <span class="timeline-company">AICTE Edu Skills (Virtual)</span>
+                                </div>
+                                <span class="timeline-date">Nov 2025 - Jan 2026</span>
+                            </div>
+                            <p class="timeline-desc text-muted">
+                                Accelerated practical exposure in full-stack architecture by building modern decoupled applications.
+                            </p>
+                            <ul class="timeline-bullets text-secondary mt-2">
+                                <li>Acquired deep hands-on expertise in building high-performance server APIs using **FastAPI**.</li>
+                                <li>Learned client-side state mapping and components with **React**, structuring responsive dashboards.</li>
+                                <li>Designed REST endpoints, mapped database models using ORMs, and simulated production deployment workflows.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Internship 2 -->
+                    <div class="timeline-item reveal-on-scroll stagger-2">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-panel timeline-content glass-panel-hover">
+                            <div class="timeline-meta">
+                                <div>
+                                    <h4 class="timeline-title">Java Development Intern</h4>
+                                    <span class="timeline-company">Thinkpad Edu Tech</span>
+                                </div>
+                                <span class="timeline-date">Jun 2025 - Aug 2025</span>
+                            </div>
+                            <p class="timeline-desc text-muted">
+                                Focused on deep backend OOP logical design, object architecture, and web systems development.
+                            </p>
+                            <ul class="timeline-bullets text-secondary mt-2">
+                                <li>Engineered standard-compliant backend logic for a multi-role Job Portal system.</li>
+                                <li>Enforced rigorous **Object-Oriented Programming (OOP)** principles to assure modularity, extensibility, and security of database interactions.</li>
+                                <li>Collaborated closely on resolving backend routing queries and structured data transmission.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Internship 3 -->
+                    <div class="timeline-item reveal-on-scroll stagger-3">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-panel timeline-content glass-panel-hover">
+                            <div class="timeline-meta">
+                                <div>
+                                    <h4 class="timeline-title">Virtual Intern</h4>
+                                    <span class="timeline-company">Deloitte (Forage Simulation)</span>
+                                </div>
+                                <span class="timeline-date">May 2025</span>
+                            </div>
+                            <p class="timeline-desc text-muted">
+                                Participated in analytical, technical consulting simulation processes focused on data processing.
+                            </p>
+                            <ul class="timeline-bullets text-secondary mt-2">
+                                <li>Completed data analytics modeling tasks and structured presentation matrices.</li>
+                                <li>Simulated consulting tasks addressing real-world enterprise requirements and analytical workflows.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     CORE PROJECTS SECTION
+     ========================================== -->
+<section id="projects" class="section-padding bg-black bg-opacity-10 reveal-on-scroll">
+    <div class="container">
+        <div class="section-title-container text-center reveal-on-scroll">
+            <span class="section-subtitle">My Engineered Products</span>
+            <h2 class="section-title">Featured Projects</h2>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Project 1 -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-1">
+                <div class="glass-panel glass-panel-hover project-card">
+                    <div class="project-card-body d-flex flex-column h-100">
+                        <span class="project-tag">AI & NLP Chatbot</span>
+                        <h4 class="project-title text-white fw-bold">Mind Mate</h4>
+                        <p class="project-desc text-muted mb-3" style="font-size: 0.9rem;">
+                            A responsive full-stack mental health conversation bot designed to evaluate emotional prompts and return highly empathetic, contextualized responses.
+                        </p>
+                        
+                        <!-- Project Metrics -->
+                        <div class="project-metrics border-top border-bottom border-secondary border-opacity-10 py-2 mb-3">
+                            <div class="row text-center g-0">
+                                <div class="col-6 border-end border-secondary border-opacity-10">
+                                    <span class="d-block text-primary fw-bold" style="font-size: 1.1rem;">+92%</span>
+                                    <span class="text-muted small" style="font-size: 0.7rem;">Test Satisfaction</span>
+                                </div>
+                                <div class="col-6">
+                                    <span class="d-block text-info fw-bold" style="font-size: 1.1rem;">&lt; 150ms</span>
+                                    <span class="text-muted small" style="font-size: 0.7rem;">Response Latency</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recruiter Details -->
+                        <div class="project-details-block mb-3 text-start">
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-shield-fill text-primary me-1"></i> Problem Solved:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Empathy-deprived AI support; created a structured grounding conversational space.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-cpu-fill text-primary me-1"></i> Tech & Features:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Python, Flask, NLP parsing engines, Dialogflow API integration.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-exclamation-triangle-fill text-warning me-1"></i> Challenge:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Parsing ambiguous user contexts and assuring smooth dialogue fallback thresholds.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-check-circle-fill text-success me-1"></i> Outcome:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Created decoupled backend models mapping real-time emotional values to contextual API responses.</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-tech mb-3">
+                            <span class="project-tech-badge">Python</span>
+                            <span class="project-tech-badge">Flask</span>
+                            <span class="project-tech-badge">NLP</span>
+                            <span class="project-tech-badge">Dialogflow</span>
+                        </div>
+                        
+                        <div class="project-actions mt-auto d-flex gap-2">
+                            <a href="https://github.com/vadthyashivaprasadnaik" target="_blank" class="btn btn-outline-custom btn-sm flex-fill">
+                                <i class="fab fa-github me-1"></i> Code
+                            </a>
+                            <a href="#contact" class="btn btn-gradient btn-sm flex-fill text-center">
+                                <i class="fas fa-external-link-alt me-1"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-2">
+                <div class="glass-panel glass-panel-hover project-card">
+                    <div class="project-card-body d-flex flex-column h-100">
+                        <span class="project-tag">Productivity Platform</span>
+                        <h4 class="project-title text-white fw-bold">Time Loom Mapper</h4>
+                        <p class="project-desc text-muted mb-3" style="font-size: 0.9rem;">
+                            A highly optimized productivity web dashboard that maps calendar logs, schedule blocks, and task nodes. Upgraded from a legacy Tkinter desktop engine.
+                        </p>
+                        
+                        <!-- Project Metrics -->
+                        <div class="project-metrics border-top border-bottom border-secondary border-opacity-10 py-2 mb-3">
+                            <div class="row text-center g-0">
+                                <div class="col-6 border-end border-secondary border-opacity-10">
+                                    <span class="d-block text-primary fw-bold" style="font-size: 1.1rem;">+85%</span>
+                                    <span class="text-muted small" style="font-size: 0.7rem;">Access Speedup</span>
+                                </div>
+                                <div class="col-6">
+                                    <span class="d-block text-info fw-bold" style="font-size: 1.1rem;">-40%</span>
+                                    <span class="text-muted small" style="font-size: 0.7rem;">Time Overhead</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recruiter Details -->
+                        <div class="project-details-block mb-3 text-start">
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-shield-fill text-primary me-1"></i> Problem Solved:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Rigid desktop interfaces; created a clean, fast schedule blocking platform.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-cpu-fill text-primary me-1"></i> Tech & Features:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">HTML5, CSS3, Bootstrap 5, JavaScript, Python Flask backend.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-exclamation-triangle-fill text-warning me-1"></i> Challenge:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Migrating complex desktop states into modular asynchronous web engines.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-check-circle-fill text-success me-1"></i> Outcome:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Reduced calendar loading latencies and enabled real-time productivity stats mapping.</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-tech mb-3">
+                            <span class="project-tech-badge">HTML5</span>
+                            <span class="project-tech-badge">Bootstrap</span>
+                            <span class="project-tech-badge">JS</span>
+                            <span class="project-tech-badge">Flask</span>
+                        </div>
+                        
+                        <div class="project-actions mt-auto d-flex gap-2">
+                            <a href="https://github.com/vadthyashivaprasadnaik" target="_blank" class="btn btn-outline-custom btn-sm flex-fill">
+                                <i class="fab fa-github me-1"></i> Code
+                            </a>
+                            <a href="#contact" class="btn btn-gradient btn-sm flex-fill text-center">
+                                <i class="fas fa-external-link-alt me-1"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="col-md-6 col-lg-4 reveal-on-scroll stagger-3">
+                <div class="glass-panel glass-panel-hover project-card">
+                    <div class="project-card-body d-flex flex-column h-100">
+                        <span class="project-tag">Enterprise System</span>
+                        <h4 class="project-title text-white fw-bold">Job Portal System</h4>
+                        <p class="project-desc text-muted mb-3" style="font-size: 0.9rem;">
+                            A secure, enterprise-grade job matching database system developed to manage candidate postings, resume links, and status queries.
+                        </p>
+                        
+                        <!-- Project Metrics -->
+                        <div class="project-metrics border-top border-bottom border-secondary border-opacity-10 py-2 mb-3">
+                            <div class="row text-center g-0">
+                                <div class="col-6 border-end border-secondary border-opacity-10">
+                                    <span class="d-block text-primary fw-bold" style="font-size: 1.1rem;">100%</span>
+                                    <span class="text-muted small" style="font-size: 0.7rem;">SQL-Safe APIs</span>
+                                </div>
+                                <div class="col-6">
+                                    <span class="d-block text-info fw-bold" style="font-size: 1.1rem;">&lt; 80ms</span>
+                                    <span class="text-muted small" style="font-size: 0.7rem;">Query Speeds</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recruiter Details -->
+                        <div class="project-details-block mb-3 text-start">
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-shield-fill text-primary me-1"></i> Problem Solved:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Vulnerable, flat candidate systems; introduced OOP role validations.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-cpu-fill text-primary me-1"></i> Tech & Features:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Java, Object-Oriented Principles, Spring Tools, PostgreSQL.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-exclamation-triangle-fill text-warning me-1"></i> Challenge:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Assuring absolute modular backend scaling under high concurrent query loads.</span>
+                            </div>
+                            <div class="small mb-2">
+                                <span class="text-white fw-bold"><i class="bi bi-check-circle-fill text-success me-1"></i> Outcome:</span>
+                                <span class="text-secondary" style="font-size: 0.85rem;">Developed highly structured candidate posting pipelines that prevent injection attacks.</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-tech mb-3">
+                            <span class="project-tech-badge">Java</span>
+                            <span class="project-tech-badge">OOP</span>
+                            <span class="project-tech-badge">Spring</span>
+                            <span class="project-tech-badge">PostgreSQL</span>
+                        </div>
+                        
+                        <div class="project-actions mt-auto d-flex gap-2">
+                            <a href="https://github.com/vadthyashivaprasadnaik" target="_blank" class="btn btn-outline-custom btn-sm flex-fill">
+                                <i class="fab fa-github me-1"></i> Code
+                            </a>
+                            <a href="#contact" class="btn btn-gradient btn-sm flex-fill text-center">
+                                <i class="fas fa-external-link-alt me-1"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     EDUCATION SECTION
+     ========================================== -->
+<section id="education" class="section-padding reveal-on-scroll">
+    <div class="container">
+        <div class="section-title-container text-center reveal-on-scroll">
+            <span class="section-subtitle">Academic Milestones</span>
+            <h2 class="section-title">Education</h2>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="timeline">
+                    <!-- B.Tech -->
+                    <div class="timeline-item reveal-on-scroll stagger-1">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-panel timeline-content glass-panel-hover">
+                            <div class="timeline-meta">
+                                <div>
+                                    <h4 class="timeline-title">B. Tech — Computer Science Engineering</h4>
+                                    <span class="timeline-company">Narsimha Reddy Engineering College (NRCM)</span>
+                                </div>
+                                <span class="timeline-date">2024 - 2028</span>
+                            </div>
+                            <p class="timeline-desc text-muted">
+                                Focusing on advanced computation, data systems, and software methodologies.
+                            </p>
+                            <div class="mt-3 d-flex align-items-center gap-4 flex-wrap">
+                                <span class="badge bg-primary px-3 py-2 rounded-pill"><i class="bi bi-award-fill me-1"></i> CGPA: 7.66</span>
+                                <span class="text-secondary small"><i class="bi bi-journal-code me-1"></i> Top competitive programming performer from college</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Intermediate -->
+                    <div class="timeline-item reveal-on-scroll stagger-2">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-panel timeline-content glass-panel-hover">
+                            <div class="timeline-meta">
+                                <div>
+                                    <h4 class="timeline-title">Intermediate — MPC (Maths, Physics, Chemistry)</h4>
+                                    <span class="timeline-company">Narayana Junior College</span>
+                                </div>
+                                <span class="timeline-date">2022 - 2024</span>
+                            </div>
+                            <p class="timeline-desc text-muted">
+                                Rigorous foundation in analytical sciences, calculus, and logical processing.
+                            </p>
+                            <div class="mt-3">
+                                <span class="badge bg-secondary px-3 py-2 rounded-pill"><i class="bi bi-percent me-1"></i> Score: 80%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- SSC -->
+                    <div class="timeline-item reveal-on-scroll stagger-3">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-panel timeline-content glass-panel-hover">
+                            <div class="timeline-meta">
+                                <div>
+                                    <h4 class="timeline-title">Secondary School Certificate (SSC)</h4>
+                                    <span class="timeline-company">Nalanda Vidhya Bhavan High School</span>
+                                </div>
+                                <span class="timeline-date">2022</span>
+                            </div>
+                            <p class="timeline-desc text-muted">
+                                Completed secondary general school certificate with distinction.
+                            </p>
+                            <div class="mt-3">
+                                <span class="badge bg-secondary px-3 py-2 rounded-pill"><i class="bi bi-percent me-1"></i> Score: 88%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     CERTIFICATIONS & ACHIEVEMENTS SECTION
+     ========================================== -->
+<section id="certifications" class="section-padding bg-black bg-opacity-10 reveal-on-scroll">
+    <div class="container">
+        <div class="section-title-container text-center reveal-on-scroll">
+            <span class="section-subtitle">Verified Credentials & Wins</span>
+            <h2 class="section-title">Certifications & Achievements</h2>
+        </div>
+        
+        <!-- Competitive wins sub-block -->
+        <h4 class="fw-bold mb-4" style="color: var(--secondary-color); font-family: var(--font-heading); text-align: center;"><i class="bi bi-trophy-fill me-2"></i> Coding Achievements</h4>
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-3 reveal-on-scroll stagger-1">
+                <div class="glass-panel glass-panel-hover p-4 text-center h-100 border border-secondary border-opacity-10">
+                    <div class="fs-1 text-warning mb-3"><i class="bi bi-globe"></i></div>
+                    <h5 class="fw-bold">Global Rank 361</h5>
+                    <p class="text-muted small mb-0 mt-2">Season 13 of **TCS CodeVita** (Top performer from our college campus).</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 reveal-on-scroll stagger-2">
+                <div class="glass-panel glass-panel-hover p-4 text-center h-100 border border-secondary border-opacity-10">
+                    <div class="fs-1 text-danger mb-3"><i class="bi bi-code-square"></i></div>
+                    <h5 class="fw-bold">250+ Solved</h5>
+                    <p class="text-muted small mb-0 mt-2">Active coder on **CodeChef** platform with massive problem-solving record.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 reveal-on-scroll stagger-3">
+                <div class="glass-panel glass-panel-hover p-4 text-center h-100 border border-secondary border-opacity-10">
+                    <div class="fs-1 text-primary mb-3"><i class="bi bi-award-fill"></i></div>
+                    <h5 class="fw-bold">50-Day Gold Streak</h5>
+                    <p class="text-muted small mb-0 mt-2">**Gold Streak & Silver Badge** holder on CodeChef.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 reveal-on-scroll stagger-4">
+                <div class="glass-panel glass-panel-hover p-4 text-center h-100 border border-secondary border-opacity-10">
+                    <div class="fs-1 text-success mb-3"><i class="bi bi-cpu-fill"></i></div>
+                    <h5 class="fw-bold">Hackathoner</h5>
+                    <p class="text-muted small mb-0 mt-2">Active participant in national-level and college hackathons.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TCS CodeVita Spotlight Banner -->
+        <div class="row justify-content-center my-5 reveal-on-scroll">
+            <div class="col-lg-10">
+                <div class="glass-panel p-4 p-md-5 border border-primary border-opacity-25" style="box-shadow: 0 15px 40px rgba(139, 92, 246, 0.15);">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-6 text-center">
+                            <img src="{{ url_for('static', filename='images/tcs_codevita_banner.png') }}" class="img-fluid rounded-3 border border-secondary border-opacity-10 shadow-lg" alt="NRCM TCS CodeVita Rank Banner" style="max-height: 380px;" loading="lazy">
+                        </div>
+                        <div class="col-md-6">
+                            <span class="badge mb-2 px-3 py-2 rounded-pill" style="font-family: var(--font-heading); font-size: 0.8rem; background: rgba(139, 92, 246, 0.15); border: 1px solid var(--primary-color); color: var(--primary-color);">TCS CodeVita Spotlight</span>
+                            <h3 class="fw-bold mb-3" style="font-family: var(--font-heading);">College Pride & Ranks</h3>
+                            <p class="text-secondary leading-relaxed mb-4">
+                                Deeply proud to represent **Narsimha Reddy Engineering College (NRCM)** on the global competitive programming stage! In **TCS CodeVita Season 13**, I achieved a **Global Rank of 361**, securing the **#1 Top Performer** position at our college.
+                            </p>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="fs-4 text-warning"><i class="bi bi-award-fill"></i></span>
+                                    <span class="fw-semibold">Global Rank: 361</span>
+                                </div>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="fs-4 text-secondary"><i class="bi bi-mortarboard-fill"></i></span>
+                                    <span class="fw-semibold">NRCM Pride</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Professional Certifications grid -->
+        <h4 class="fw-bold mb-4 mt-5" style="color: var(--primary-color); font-family: var(--font-heading); text-align: center;"><i class="bi bi-patch-check-fill me-2"></i> Professional Certifications</h4>
+        <div class="row g-4">
+            <div class="col-md-6 reveal-on-scroll stagger-1">
+                <div class="glass-panel glass-panel-hover cert-card">
+                    <div class="cert-icon-wrapper">
+                        <i class="bi bi-mortarboard-fill"></i>
+                    </div>
+                    <div>
+                        <h4 class="cert-title">Data Science Certificate</h4>
+                        <p class="cert-issuer">IIIT-Hyderabad (IIIT-H)</p>
+                        <span class="cert-date">Professional Program</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 reveal-on-scroll stagger-2">
+                <div class="glass-panel glass-panel-hover cert-card">
+                    <div class="cert-icon-wrapper">
+                        <i class="bi bi-google"></i>
+                    </div>
+                    <div>
+                        <h4 class="cert-title">Google AI-ML Certification</h4>
+                        <p class="cert-issuer">AICTE Powered</p>
+                        <span class="cert-date">AICTE Verified</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 reveal-on-scroll stagger-3">
+                <div class="glass-panel glass-panel-hover cert-card">
+                    <div class="cert-icon-wrapper">
+                        <i class="bi bi-code-slash"></i>
+                    </div>
+                    <div>
+                        <h4 class="cert-title">Java Certification</h4>
+                        <p class="cert-issuer">AICTE Powered</p>
+                        <span class="cert-date">Enterprise Java</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 reveal-on-scroll stagger-4">
+                <div class="glass-panel glass-panel-hover cert-card">
+                    <div class="cert-icon-wrapper">
+                        <i class="bi bi-briefcase-fill"></i>
+                    </div>
+                    <div>
+                        <h4 class="cert-title">Generative AI Simulation</h4>
+                        <p class="cert-issuer">TATA (Forage)</p>
+                        <span class="cert-date">Virtual Simulation Certificate</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 reveal-on-scroll stagger-5">
+                <div class="glass-panel glass-panel-hover cert-card">
+                    <div class="cert-icon-wrapper">
+                        <i class="bi bi-shield-fill-check"></i>
+                    </div>
+                    <div>
+                        <h4 class="cert-title">Cisco Javascript Specialist</h4>
+                        <p class="cert-issuer">Cisco Academy</p>
+                        <span class="cert-date">Core Client Logic Specialist</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 reveal-on-scroll stagger-6">
+                <div class="glass-panel glass-panel-hover cert-card">
+                    <div class="cert-icon-wrapper">
+                        <i class="bi bi-lightning-fill"></i>
+                    </div>
+                    <div>
+                        <h4 class="cert-title">CODESTORM 2026</h4>
+                        <p class="cert-issuer">Technical Competitive Platform</p>
+                        <span class="cert-date">Competitive coding achievement</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     CODING PROFILES SECTION
+     ========================================== -->
+<section id="coding-profiles" class="section-padding bg-black bg-opacity-10 reveal-on-scroll">
+    <div class="container">
+        <div class="section-title-container text-center reveal-on-scroll">
+            <span class="section-subtitle">Consistent Problem Solving</span>
+            <h2 class="section-title">Coding Profiles</h2>
+        </div>
+        
+        <div class="row g-4 justify-content-center">
+            <!-- CodeChef Card -->
+            <div class="col-md-6 col-lg-3 reveal-on-scroll stagger-1">
+                <div class="glass-panel glass-panel-hover coding-profile-card p-4 text-center h-100 border border-secondary border-opacity-10 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="fs-1 text-danger mb-3"><i class="bi bi-code-slash animated-icon"></i></div>
+                        <h4 class="fw-bold text-white">CodeChef</h4>
+                        <p class="text-secondary small mt-2">v_s_p_naik</p>
+                        <div class="my-3">
+                            <span class="badge bg-danger px-3 py-2 rounded-pill"><i class="bi bi-star-fill text-warning me-1"></i>1-Star Coder (1026)</span>
+                        </div>
+                        <ul class="list-unstyled text-start small mt-3 border-top border-secondary border-opacity-10 pt-3 text-secondary">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>250+</strong> Solved Problems</li>
+                            <li class="mb-2"><i class="bi bi-fire text-warning me-2"></i><strong>50-Day</strong> Gold Streak</li>
+                            <li class="mb-2"><i class="bi bi-award-fill text-info me-2"></i>Silver Problem Solver</li>
+                            <li class="mb-2"><i class="bi bi-trophy-fill text-warning me-2"></i><strong>38</strong> Contests Participated</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.codechef.com/users/v_s_p_naik" target="_blank" class="btn btn-outline-custom btn-sm mt-3 w-100">
+                        <i class="bi bi-box-arrow-up-right me-1"></i>View Profile
+                    </a>
+                </div>
+            </div>
+            
+            <!-- LeetCode Card -->
+            <div class="col-md-6 col-lg-3 reveal-on-scroll stagger-2">
+                <div class="glass-panel glass-panel-hover coding-profile-card p-4 text-center h-100 border border-secondary border-opacity-10 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="fs-1 text-warning mb-3"><i class="bi bi-terminal-fill animated-icon"></i></div>
+                        <h4 class="fw-bold text-white">LeetCode</h4>
+                        <p class="text-secondary small mt-2">xvtCMGJcyH</p>
+                        <div class="my-3">
+                            <span class="badge bg-warning text-dark px-3 py-2 rounded-pill"><i class="bi bi-code-square me-1"></i>DSA Practice</span>
+                        </div>
+                        <ul class="list-unstyled text-start small mt-3 border-top border-secondary border-opacity-10 pt-3 text-secondary">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Algorithmic Problem Solving</li>
+                            <li class="mb-2"><i class="bi bi-lightning-fill text-warning me-2"></i>Core Arrays & Loops Focus</li>
+                            <li class="mb-2"><i class="bi bi-award-fill text-success me-2"></i>Interactive Solution Submissions</li>
+                            <li class="mb-2"><i class="bi bi-arrow-up-right-circle-fill text-info me-2"></i>Active Sandbox Profile</li>
+                        </ul>
+                    </div>
+                    <a href="https://leetcode.com/u/xvtCMGJcyH/" target="_blank" class="btn btn-outline-custom btn-sm mt-3 w-100">
+                        <i class="bi bi-box-arrow-up-right me-1"></i>View Profile
+                    </a>
+                </div>
+            </div>
+
+            <!-- HackerRank Card -->
+            <div class="col-md-6 col-lg-3 reveal-on-scroll stagger-3">
+                <div class="glass-panel glass-panel-hover coding-profile-card p-4 text-center h-100 border border-secondary border-opacity-10 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="fs-1 text-success mb-3"><i class="bi bi-cpu-fill animated-icon"></i></div>
+                        <h4 class="fw-bold text-white">HackerRank</h4>
+                        <p class="text-secondary small mt-2">24x01a05cl</p>
+                        <div class="my-3">
+                            <span class="badge bg-success px-3 py-2 rounded-pill"><i class="bi bi-patch-check-fill me-1"></i>Basic Assessments</span>
+                        </div>
+                        <ul class="list-unstyled text-start small mt-3 border-top border-secondary border-opacity-10 pt-3 text-secondary">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Java Syntax Challenges</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Basic Problem Solving Tasks</li>
+                            <li class="mb-2"><i class="bi bi-code-square text-info me-2"></i>Core Syntax Verifications</li>
+                            <li class="mb-2"><i class="bi bi-cpu text-warning me-2"></i>Active Student Account</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.hackerrank.com/profile/24x01a05cl" target="_blank" class="btn btn-outline-custom btn-sm mt-3 w-100">
+                        <i class="bi bi-box-arrow-up-right me-1"></i>View Profile
+                    </a>
+                </div>
+            </div>
+
+            <!-- GitHub Card -->
+            <div class="col-md-6 col-lg-3 reveal-on-scroll stagger-4">
+                <div class="glass-panel glass-panel-hover coding-profile-card p-4 text-center h-100 border border-secondary border-opacity-10 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="fs-1 text-info mb-3"><i class="fab fa-github animated-icon"></i></div>
+                        <h4 class="fw-bold text-white">GitHub</h4>
+                        <p class="text-secondary small mt-2">vadthyashivaprasadnaik</p>
+                        <div class="my-3">
+                            <span class="badge bg-info px-3 py-2 rounded-pill"><i class="bi bi-folder-fill me-1"></i>Full-Stack Creator</span>
+                        </div>
+                        <ul class="list-unstyled text-start small mt-3 border-top border-secondary border-opacity-10 pt-3 text-secondary">
+                            <li class="mb-2"><i class="bi bi-folder2-open text-warning me-2"></i><strong>10+</strong> Repositories</li>
+                            <li class="mb-2"><i class="bi bi-git text-danger me-2"></i>Git Version Workflows</li>
+                            <li class="mb-2"><i class="bi bi-star-fill text-warning me-2"></i>Interactive Deployed Demos</li>
+                            <li class="mb-2"><i class="bi bi-people-fill text-info me-2"></i>Active Contributor</li>
+                        </ul>
+                    </div>
+                    <a href="https://github.com/vadthyashivaprasadnaik" target="_blank" class="btn btn-outline-custom btn-sm mt-3 w-100">
+                        <i class="bi bi-box-arrow-up-right me-1"></i>View Profile
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     CONTACT SECTION
+     ========================================== -->
+<section id="contact" class="section-padding reveal-on-scroll">
+    <div class="container">
+        <div class="section-title-container text-center reveal-on-scroll">
+            <span class="section-subtitle">Get In Touch</span>
+            <h2 class="section-title">Contact Me</h2>
+        </div>
+        
+        <div class="row g-5">
+            <!-- Left Info Cards -->
+            <div class="col-lg-5">
+                <h3 class="fw-bold mb-4" style="font-family: var(--font-heading);">Let's Build the Future of Software Together!</h3>
+                <p class="text-secondary mb-4 leading-relaxed">
+                    I am actively seeking technical internships and software developer roles for 2026 and onwards. If you have an opportunity that matches my skills, or simply want to talk algorithms, feel free to reach out!
+                </p>
+                
+                <!-- Name Card -->
+                <div class="glass-panel contact-info-card">
+                    <div class="contact-icon-box">
+                        <i class="bi bi-person-fill"></i>
+                    </div>
+                    <div class="contact-info-details">
+                        <h6>Full Name</h6>
+                        <p class="mb-0 text-white fw-bold">VADTHYA SHIVA PRASAD NAIK</p>
+                    </div>
+                </div>
+                
+                <!-- Email Card -->
+                <div class="glass-panel contact-info-card">
+                    <div class="contact-icon-box">
+                        <i class="bi bi-envelope-fill"></i>
+                    </div>
+                    <div class="contact-info-details">
+                        <h6>Email Me</h6>
+                        <a href="mailto:vshivaprasadnaik@gmail.com">vshivaprasadnaik@gmail.com</a>
+                    </div>
+                </div>
+                
+                <!-- Location Card -->
+                <div class="glass-panel contact-info-card">
+                    <div class="contact-icon-box">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+                    <div class="contact-info-details">
+                        <h6>Location</h6>
+                        <p>Hyderabad, Telangana, India</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Contact Form -->
+            <div class="col-lg-7">
+                <div class="glass-panel contact-form-card">
+                    <!-- Form Feedback Notification -->
+                    <div id="formFeedback" class="form-feedback"></div>
+                    
+                    <form id="contactForm" novalidate>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="custom-form-group floating-group">
+                                    <input type="text" id="name" name="name" class="form-control form-control-custom" placeholder=" " required>
+                                    <label for="name">Your Name <span class="text-danger">*</span></label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="custom-form-group floating-group">
+                                    <input type="email" id="email" name="email" class="form-control form-control-custom" placeholder=" " required>
+                                    <label for="email">Email Address <span class="text-danger">*</span></label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="custom-form-group floating-group">
+                            <input type="text" id="subject" name="subject" class="form-control form-control-custom" placeholder=" " required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        
+                        <div class="custom-form-group floating-group">
+                            <textarea id="message" name="message" rows="5" class="form-control form-control-custom" placeholder=" " required></textarea>
+                            <label for="message">Your Message <span class="text-danger">*</span></label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-gradient w-100 py-3 mt-2">
+                            <span class="spinner-border spinner-border-sm d-none me-2" role="status" aria-hidden="true"></span>
+                            <span class="submit-btn-text">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
